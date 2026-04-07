@@ -27,17 +27,17 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // 2. Ripple Effect for Interactive Elements
     document.querySelectorAll('button, .btn-primary, .btn-secondary, .btn-cta, .faq-item').forEach(button => {
-        button.addEventListener('click', function(e) {
+        button.addEventListener('click', function (e) {
             const rect = this.getBoundingClientRect();
             const x = e.clientX - rect.left;
             const y = e.clientY - rect.top;
-            
+
             const ripples = document.createElement('span');
             ripples.className = 'ripple-span';
             ripples.style.left = x + 'px';
             ripples.style.top = y + 'px';
             this.appendChild(ripples);
-            
+
             setTimeout(() => {
                 ripples.remove();
             }, 600);
@@ -49,10 +49,10 @@ document.addEventListener('DOMContentLoaded', () => {
     faqItems.forEach(item => {
         const toggleIcon = item.querySelector('.material-symbols-outlined');
         const answer = item.querySelector('.faq-answer');
-        
+
         item.addEventListener('click', () => {
             const isOpen = answer.classList.contains('active');
-            
+
             // Close other items
             faqItems.forEach(otherItem => {
                 const otherAnswer = otherItem.querySelector('.faq-answer');
@@ -105,7 +105,7 @@ document.addEventListener('DOMContentLoaded', () => {
     document.addEventListener('mousemove', (e) => {
         const moveX = (e.clientX - window.innerWidth / 2) * 0.015;
         const moveY = (e.clientY - window.innerHeight / 2) * 0.015;
-        
+
         const blobs = document.querySelectorAll('.kinetic-blob');
         blobs.forEach((blob, index) => {
             const multiplier = (index + 1) * 0.5;
