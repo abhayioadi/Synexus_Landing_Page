@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>synexus | Interdisciplinary Tech Team</title>
+    <meta
+        content="T. John Institute of Technology’s Premier Interdisciplinary Tech Team. Innovating at the intersection of AI, Robotics, and Blockchain."
+        name="description" />
+    <link href="style.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Plus+Jakarta+Sans:wght@700;800&family=Poppins:wght@900&family=Space+Grotesk:wght@500;700&display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0"
+        rel="stylesheet" />
+    <script defer src="script.js"></script>
+    <link rel="icon" type="image/png" href="favicon.png">
+</head>
+
+<body>
+    <div class="background-blobs">
+        <div class="kinetic-blob blob-1"></div>
+        <div class="kinetic-blob blob-2"></div>
+        <div class="kinetic-blob blob-3"></div>
+    </div>
+
+    <!-- Registration Modal -->
+    <div class="modal-overlay" id="registrationModal">
+        <div class="glass-card modal-content">
+            <button class="modal-close" id="closeModal">
+                <span class="material-symbols-outlined">close</span>
+            </button>
+            <div class="modal-header">
+                <h2 class="bg-gradient-text">join the protocol</h2>
+                <p>Follow these steps to become a part of synexus</p>
+            </div>
+            <div class="modal-body">
+                <div class="registration-email">
+                    <span class="material-symbols-outlined">mail</span>
+                    <a href="mailto:anant.tjit@gmail.com">anant.tjit@gmail.com</a>
+                </div>
+                <ul class="process-flow">
+                    <li>
+                        <div class="flow-icon">1</div>
+                        <div class="flow-text">
+                            <strong>Apply via Email</strong>
+                            <span>Send your application, portfolio, and intent to the official email above.</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="flow-icon">2</div>
+                        <div class="flow-text">
+                            <strong>Test Slot Approval</strong>
+                            <span>Get approved for a physical assessment slot held within the college campus.</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="flow-icon">3</div>
+                        <div class="flow-text">
+                            <strong>Technical Assessment</strong>
+                            <span>Complete the rigorous assessment on your allotted time and showcase your logic.</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="flow-icon">4</div>
+                        <div class="flow-text">
+                            <strong>Selection Results</strong>
+                            <span>Wait for the committee to review. If not selected, you can reapply in next
+                                cycles.</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="flow-icon">5</div>
+                        <div class="flow-text">
+                            <strong>F2F Interview</strong>
+                            <span>Shortlisted candidates will face a panel interview with the synexus committee.</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="flow-icon">6</div>
+                        <div class="flow-text">
+                            <strong>Final Onboarding</strong>
+                            <span>Final decisions are sent via mail. Welcome to the core team.</span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="container navbar-content">
+            <div class="logo">synexus</div>
+            <button class="btn-cta">Login/Signup</button>
+        </div>
+        <div class="navbar-line"></div>
+    </nav>
+
+    <main>
+        <!-- 1. Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-tag">Core Mission: Redefining Tech</div>
+                <h1 class="hero-title">synexus</h1>
+                <p class="hero-tagline">Standard, not a trend. The logic, not a language.</p>
+                <h2 class="hero-subtitle">The Nexus of Tomorrow.</h2>
+                <div class="hero-btns">
+                    <button class="btn-primary" id="heroApplyBtn">Initiate Sequence</button>
+                </div>
+            </div>
+            <div class="scroll-indicator bounce">
+                <span class="scroll-text">System Scroll</span>
+                <span class="material-symbols-outlined">expand_more</span>
+            </div>
+        </section>
+
+        <!-- 2. About Us -->
+        <section class="about" id="about">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-info">
+                        <span class="badge">Who we are</span>
+                        <h2 class="section-title">Beyond The Code.</h2>
+                        <p class="section-desc">synexus is more than a team; it's a movement. We are a collective of
+                            developers, designers, and visionaries committed to pushing the boundaries of what's
+                            possible at T. John Institute of Technology.</p>
+                        <div class="stats-grid">
+                            <div class="glass-card stat-card">
+                                <div class="stat-value">10+</div>
+                                <div class="stat-label">Active Members & Counting More...</div>
+                            </div>
+                            <div class="glass-card stat-card">
+                                <div class="stat-value">3+</div>
+                                <div class="stat-label">Live Projects to work with</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image-container">
+                        <img alt="Team Hub" class="about-image"
+                            src="https://media.istockphoto.com/id/1367515302/photo/anonymous-people-avatars-in-virtual-space.jpg?s=612x612&w=0&k=20&c=GNg5sT3r1p6pq08tfzVan95FxAPgQWlff4KtFHAffcA=" />
+                        <div class="image-overlay"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="philosophy" id="directives">
+            <div class="container">
+                <div class="section-header text-center reveal-hidden">
+                    <span class="badge">Core Directives</span>
+                    <h2 class="section-title">The <span class="bg-gradient-text">synexus Manifest</span></h2>
+                </div>
+
+                <div class="philosophy-grid">
+                    <!-- Standard vs Trend -->
+                    <div class="philosophy-panel glass-card reveal-hidden" id="p-standard">
+                        <div class="panel-content">
+                            <div class="panel-tag">Directive 01</div>
+                            <h3 class="panel-title">Standard <Br><span class="text-secondary opacity-50">not a
+                                    trend.</span></h3>
+                            <p class="panel-desc">We don't chase the flavor of the month. We architect systems built on
+                                engineering standards that stand the test of time. Stability is our baseline.</p>
+                            <div class="logic-visual v2">
+                                <div class="radar-line"></div>
+                                <div class="grid-background"></div>
+                                <div class="stable-pulse"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Logic vs Language -->
+                    <div class="philosophy-panel glass-card reveal-hidden" id="p-logic">
+                        <div class="panel-content">
+                            <div class="panel-tag">Directive 02</div>
+                            <h3 class="panel-title">The Logic <Br><span class="text-primary opacity-50">not a
+                                    language.</span></h3>
+                            <p class="panel-desc">Syntaxes are ephemeral; logical structures are eternal. Our focus is
+                                on mastering the fundamental architecture of thought that transcends any specific
+                                codebase.</p>
+                            <div class="code-flow-visual">
+                                <div class="node-tree">
+                                    <span class="material-symbols-outlined">hub</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Join Journey -->
+        <section class="journey" id="join">
+            <div class="container journey-layout">
+                <div class="journey-info">
+                    <h2 class="section-title">The Nexus <br /><span class="text-primary">Journey</span></h2>
+                    <p class="section-desc">A rigorous selection pipeline designed to identify high-caliber technical
+                        talent within the campus.</p>
+                </div>
+                <div class="journey-steps">
+                    <!-- Step 1 -->
+                    <div class="journey-item reveal-hidden">
+                        <div class="step-number">1</div>
+                        <div class="glass-card journey-card">
+                            <h3>Initial Profiling</h3>
+                            <p>Submit your technical resume and portfolio. We evaluate core vision, curiosity, and
+                                existing project depth.</p>
+                        </div>
+                    </div>
+                    <!-- Step 2 -->
+                    <div class="journey-item reveal-hidden">
+                        <div class="step-number">2</div>
+                        <div class="glass-card journey-card">
+                            <h3>Technical Grit</h3>
+                            <p>Face a real-world project challenge. Prove you can solve complex architectural problems
+                                under set constraints.</p>
+                        </div>
+                    </div>
+                    <!-- Step 3 -->
+                    <div class="journey-item reveal-hidden">
+                        <div class="step-number">3</div>
+                        <div class="glass-card journey-card">
+                            <h3>Committee Sync</h3>
+                            <p>A final culture and vision alignment interview with lead members of the synexus
+                                committee.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. FAQ Section -->
+        <section class="faq">
+            <div class="container small-container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Common Queries</h2>
+                    <p class="badge">Protocols & Policies</p>
+                </div>
+                <div class="faq-list">
+                    <div class="glass-card faq-item cursor-pointer">
+                        <div class="faq-question">
+                            <span>Is synexus only for Computer Science students?</span>
+                            <span class="material-symbols-outlined">expand_more</span>
+                        </div>
+                        <div class="faq-answer">
+                            No. synexus is an interdisciplinary team. We value logic and engineering skills over your
+                            specific department or major.
+                        </div>
+                    </div>
+                    <div class="glass-card faq-item cursor-pointer">
+                        <div class="faq-question">
+                            <span>What is the weekly time commitment required?</span>
+                            <span class="material-symbols-outlined">expand_more</span>
+                        </div>
+                        <div class="faq-answer">
+                            Members typically dedicate 10-15 hours per week on research and active live projects
+                            depending on the complexity of the task.
+                        </div>
+                    </div>
+                    <div class="glass-card faq-item cursor-pointer">
+                        <div class="faq-question">
+                            <span>Can I reapply if I failed the assessment once?</span>
+                            <span class="material-symbols-outlined">expand_more</span>
+                        </div>
+                        <div class="faq-answer">
+                            Yes. You are encouraged to learn from the feedback and reapply in the next recruitment
+                            cycle. Persistence is a core trait we look for.
+                        </div>
+                    </div>
+                    <div class="glass-card faq-item cursor-pointer">
+                        <div class="faq-question">
+                            <span>Are there any prerequisites before applying?</span>
+                            <span class="material-symbols-outlined">expand_more</span>
+                        </div>
+                        <div class="faq-answer">
+                            While no specific language is required, a deep understanding of logical structures and a
+                            finished project portfolio significantly helps.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Final CTA -->
+        <section class="final-cta">
+            <div class="container text-center reveal-hidden">
+                <h2 class="cta-title">Ready to join the <br /><span class="bg-gradient-text">Nexus?</span></h2>
+                <p class="section-desc max-w-600">The next recruitment cycle is now active. Follow the protocol and
+                    initiate your application today.</p>
+                <div class="cta-btn-wrapper">
+                    <div class="cta-glow"></div>
+                    <button class="btn-primary large" id="footerApplyBtn">Apply Now</button>
+                </div>
+            </div>
+            <div class="container map-container">
+                <img alt="map" class="map-image"
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCe7aXm55ETqvU0nDL9AzlUCTji5ZXCnhY6OuIwYy4y4utnb8Zc3P5Ifc4XYRfxe1vsE0pOEZ8WQiG8581Hv3PTxPNOu6YAE0g-Fq1IzIr8anCXOJtbH5EZ8F-cKo1vvhfotF8VujzrqVhiXMfv9hcMqRpgk-rIhk4JL0kxSDnqA95cLbeivI9p5wwoPaH33yT3mzpSNeisG-8WiVai7vj5_9U-RdY0RGmISZVqmNVe-X3AIJVoxPWW8iLC2yLqGkxq2fam8AwJmmGM" />
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <div class="footer-logo">synexus</div>
+                <p>T. John Institute of Technology’s <br> First official tech club</p>
+                <div class="social-links">
+                    <a aria-label="LinkedIn" href="https://www.linkedin.com/company/synexus-core/" target="_blank">
+                        <svg fill="currentColor" height="20" viewBox="0 0 24 24" width="20">
+                            <path
+                                d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z">
+                            </path>
+                        </svg>
+                    </a>
+                    <a aria-label="Instagram"
+                        href="https://www.instagram.com/synexuscore?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+                        target="_blank">
+                        <svg fill="currentColor" height="20" viewBox="0 0 24 24" width="20">
+                            <path
+                                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z">
+                            </path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">Contact Us</a>
+            </div>
+            <div class="footer-copy">© 2026 synexus</div>
+        </div>
+    </footer>
+</body>
+
+</html>
